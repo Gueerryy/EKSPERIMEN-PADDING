@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Eksperimen Padding</title>
+    <style>
+        body {
+            background-color: rgb(255, 192, 203);
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: #ffe3ec;
+            padding: 10px 0;
+        }
+
+        .container {
+            margin-top: 50px;
+            border: 2px solid white;
+            background-color: #ffe3ec;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-underline-offset: calc(0.08em + 0.1em);
+        }
+
+        .ul-navbar {
+            background-color: #ffe3ec;
+            margin: 0;
+            padding: 10px 28px;
+        }
+
+        .li-navbar {
+            list-style-type: circle;
+            color: #8a244b;
+        }
+
+        .li-navbar :hover {
+            background-color: hotpink;
+            transition: 0.3s;
+            transition-delay: 0.2s;
+            border-radius: 5px;
+            color: #ffcadb;
+            cursor: pointer;
+        }
+
+        .title {
+            text-align: center;
+            color: #8a244b;
+        }
+
+        .kotak1 {
+            margin-top: 50px;
+            border: 2px solid white;
+            background-color: #ffcadb;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-underline-offset: calc(0.08em + 0.1em);
+        }
+
+        .isi {
+            color: black;
+            background-color: #ffcadb;
+            text-align: justify;
+            padding: 10px;
+        }
+
+        .explain {
+            color: black;
+            background-color: #ffcadb;
+            padding: 3px;
+            text-align: justify;
+            text-decoration-thickness: 3px;
+        }
+
+        .explain2 {
+            color: #411d29;
+            background-color: #ffcadb;
+            padding: 1px;
+            text-align: justify;
+        }
+
+        .footer {
+            text-align: center;
+            color: #8a244b;
+            background-color: #ffe3ec;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <ul class="ul-navbar">
+                <li class="li-class">
+                    <a href="Index.html">Home</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak1.html">Kotak 1</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak2.html">Kotak 2</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak3.html">Kotak 3</a>
+                </li>
+            </ul>
+        </div>
+        <div class=title>
+            <h1>Selamat Datang Di Kotak Ketiga</h1>
+        </div>
+        <div class="kotak1">
+            <h1 class="isi">Ini adalah kotak Ketiga dari eksperimen padding.</h1>
+            <h2 class="explain"> Cara Penulisan & contoh syntax</h2>
+            <h2 class="explain"> Kamu bisa mengatur padding di keempat sisi elemen (atas, kanan, bawah, kiri) sekaligus
+                atau satu per satu:</h2>
+            <h3 class="explain2">• Satu nilai (semua sisi sama): padding: 20px; (menerapkan 20px ke atas, kanan, bawah,
+                dan kiri).</h3>
+            <h3 class="explain2">• Dua nilai (atas-bawah dan kiri-kanan): padding: 20px 15px; (20px untuk atas & bawah,
+                15px untuk kiri & kanan).</h3>
+            <h3 class="explain2">• Empat nilai (searah jarum jam: atas, kanan, bawah, kiri): padding: 30px 40px 50px
+                60px;.</h3>
+            <h3 class="explain2">• Per sisi spesifik: padding-top, padding-right, padding-bottom, dan padding-left.
+            </h3>
+        </div>
+
+        <div class="footer">
+            <h1 class="footer">TERIMA KASIH SUDAH BERKUNJUNG</h1>
+            <h2 class="footer">Semoga Bermanfaat</h2>
+            <p>Copyright &copy; 2029</p>
+        </div>
+
+</html>

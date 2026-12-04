@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Eksperimen Padding</title>
+    <style>
+        body {
+            background-color: rgb(255, 192, 203);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin-top: 50px;
+            border: 2px solid white;
+            background-color: #ffe3ec;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            text-underline-offset: calc(0.08em + 0.1em);
+        }
+
+        .navbar {
+            background-color: #ffe3ec;
+            padding: 10px 0;
+        }
+        .ul-navbar {
+            background-color: #ffe3ec;
+            margin: 0;
+            padding: 10px 28px;
+        }
+
+        .li-navbar {
+            list-style-type: circle;
+            color: #8a244b;
+        }
+
+        .li-navbar :hover {
+            background-color: hotpink;
+            transition: 0.3s;
+            transition-delay: 0.2s;
+            border-radius: 5px;
+            color: #ffcadb;
+            cursor: pointer;
+        }
+
+        .welcome {
+            text-align: center;
+            color: #8a244b;
+        }
+
+        .content {
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid white;
+            background-color: #ffe3ec;
+            font-family: Arial, sans-serif;
+        }
+
+        .paragraf1 {
+            color: #8a244b;
+            text-align: justify;
+        }
+
+        .paragraf {
+            color: #8a244b;
+            text-align: justify;
+            text-decoration: underline;
+            text-underline-offset: calc(0.08em + 0.1em);
+            text-decoration-thickness: 2px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            padding: 20px;
+            border: 2px solid white;
+            background-color: #ffe3ec;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="navbar">
+            <ul class="ul-navbar">
+                <li class="li-class">
+                    <a href="index.html">Home</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak1.html">Kotak 1</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak2.html">Kotak 2</a>
+                </li>
+                <li class="li-class">
+                    <a href="kotak3.html">Kotak 3</a>
+                </li>
+            </ul>
+        </div>
+        <h1 class="welcome">Selamat Datang</h1>
+        <h2 class="welcome">Di Eksperimen Padding</h2>
+    </div>
+
+    <div class="content">
+        <h2 class="welcome">Ini adalah halaman utama dari eksperimen padding.</h2>
+        <h3 class="paragraf1">disini saya akan belajar tentang padding dalam CSS.</h3>
+        <p class="paragraf">padding adalah jarak antara konten dan border.</p>
+        <p class="paragraf">padding dapat diatur dengan menggunakan properti padding.</p>
+        <p class="paragraf">padding dapat diatur dengan menggunakan satuan px, em, rem, %, dan lainnya.</p>
+        <p class="paragraf">padding dapat diatur dengan menggunakan shorthand padding.</p>
+    </div>
+
+    <div class="footer">
+        <h1 class="welcome">TERIMA KASIH SUDAH BERKUNJUNG</h1>
+        <p>Copyright &copy; 2029</p>
+    </div>  
+</body>
+
+</html>
